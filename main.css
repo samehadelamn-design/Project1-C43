@@ -1,0 +1,479 @@
+/* Basics Page */
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+:root
+{
+    scroll-behavior: smooth;
+    font-family: "Assistant", sans-serif;
+    scroll-padding-top: 70px;
+    
+    
+}
+
+
+/* Home Page */
+
+.navbar .navbar-brand
+{
+    font-size: 28px;
+   font-weight: 600;
+   line-height: 34px;
+   color: white;
+}
+
+.nav-link 
+{
+    color: white;
+    font-size: 16px;
+   font-weight: 600;
+   line-height: 24px;
+    
+}
+.navbar .nonActive a::before
+{
+    content: '';
+    width: 0%;
+    height: 3px;
+    position: absolute;
+    bottom:0;
+    left: 0;
+    background-color: white;
+    transition: width 0.5s;
+    
+}
+.navbar .nonActive a:hover::before
+{
+    width : 75%;   
+   
+}
+
+.navbar .active::after
+{
+    content: '';
+    width: 75%;
+    height: 3px;
+    background-color: white;
+    position: absolute;
+    bottom:0;
+    left: 0;
+}
+
+.home
+{
+    background-image: linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.6)) , url('images/hero-bg.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.home-txt h1
+{
+    
+   font-size: 40px;
+   font-weight: 400;
+   line-height: 40px;
+}
+.home-txt span
+{
+    font-size: 30px;
+   font-weight: 500;
+   line-height: 50px;
+}
+
+.home-txt span::after
+{
+    content: '';
+    animation: typing 10s infinite;
+}
+@keyframes typing {
+    0%{content: 'D|'}
+    1%{content: 'De|'}
+    2%{content: 'Des|'}
+    3%{content: 'Desi|'}
+    4%{content: 'Desig|'}
+    5%{content: 'Design|'}
+    6%{content: 'Designe|'}
+    7%{content: 'Designer|'}
+    8%{content: 'Designe|'}
+    9%{content: 'Design|'}
+    10%{content: 'Desig|'}
+    11%{content: 'Desi|'}
+    12%{content: 'Des|'}
+    13%{content: 'De|'}
+    14%{content: 'D|'}
+    15%{content: '|'}
+    16%{content: 'D|'}
+    17%{content: 'De|'}
+    18%{content: 'Dev|'}
+    19%{content: 'Deve|'}
+    20%{content: 'Develo|'}
+    21%{content: 'Develop|'}
+    22%{content: 'Develope|'}
+    23%{content: 'Developer|'}
+    30%{content: 'Develope|'}
+    31%{content: 'Develop|'}
+    32%{content: 'Develo|'}
+    33%{content: 'Devel|'}
+    34%{content: 'Deve|'}
+    35%{content: 'Deve|'}
+    36%{content: 'Dev|'}
+    37%{content: 'De|'}
+    38%{content: 'D|'}
+    39%{content: '|'}
+    40%{content: 'F|'}
+    41%{content: 'Fr|'}
+    42%{content: 'Fre|'}
+    43%{content: 'Free|'}
+    44%{content: 'Freel|'}
+    45%{content: 'Freela|'}
+    46%{content: 'Freelan|'}
+    47%{content: 'Freelanc|'}
+    48%{content: 'Freelance|'}
+    50%{content: 'Freelancer|'}
+    55%{content: 'Freelancer|'}
+    56%{content: 'Freelanc|'}
+    57%{content: 'Freela|'}
+    58%{content: 'Free|'}
+    59%{content: 'Fr|'}
+    60%{content: 'P|'}
+    63%{content: 'Ph|'}
+    66%{content: 'Pho|'}
+    69%{content: 'Phot|'}
+    70%{content: 'Photo|'}
+    72%{content: 'Photog|'}
+    74%{content: 'Photogr|'}
+    76%{content: 'Photogra|'}
+    78%{content: 'Photograp|'}
+    80%{content: 'Photograph|'}
+    82%{content: 'Photographe|'}
+    84%{content: 'Photographer|'}
+    88%{content: 'Photographe|'}
+    89%{content: 'Photograph|'}
+    90%{content: 'Photograp|'}
+    91%{content: 'Photogra|'}
+    92%{content: 'Photogr|'}
+    93%{content: 'Photog|'}
+    94%{content: 'Photo|'}
+    95%{content: 'Phot|'}
+    96%{content: 'Pho|'}
+    98%{content: 'Ph|'}
+    99%{content: 'P|'}
+    100%{content: '|'}
+
+}
+
+/* About Page */
+
+.about h5::after
+{
+    content: '';
+    width: 20%;
+    height: 3px;
+    background-color: #0078FF;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+}
+.about span
+{
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 26px;
+}
+.about p{
+    font-weight: 300;
+    font-size: 20px;
+    line-height: 30px ;
+}
+.about .my-2 , .about h6
+{
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px ;
+}
+.about h2
+{
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 24px ;
+}
+.about h5
+{
+    font-weight: 500;
+    font-size: 32px;
+    line-height: 38px ;
+}
+
+/* Services Page */
+
+.services .circle
+{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border: 10px solid rgb(0, 120, 255);
+    transition: all .5s;
+    margin: auto;
+    margin-bottom: 20px;
+}
+.services .line
+{
+    width: max-content;
+    margin: auto;
+}
+.services h3
+{
+    font-weight: 700;
+    line-height: 58px;
+    font-size: 48px;
+}
+.services h2
+{
+    font-weight: 500;
+    line-height: 27px;
+    font-size: 22px;
+}
+.services .line::after
+{
+    content: '';
+    height: 4px;
+    width: 15%;
+    background-color: #0078FF;
+    position: absolute;
+    bottom: -40%;
+    left: 43%;
+}
+ .services .circle i
+{
+    padding-top: 40px;
+}
+
+.services .box:hover .circle
+{
+    border: 10px solid #CDE1F8;
+    background-color: rgb(0, 120, 255) ;
+}
+
+/* Statics Page */
+
+.statics
+{   
+    background-image: linear-gradient(rgba(8,120,183,.6), rgba(8, 120, 228, 0.7)) , url('images/counters-bg.jpg');
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    
+   
+}
+.statics .circle
+{   
+    width: 100px;
+    height: 100px;
+    margin: auto;
+    border-radius: 50%;
+    border: 10px solid #CDE1F8;
+ 
+}
+.statics i
+{
+    margin-top: 45%;
+}
+.statics p
+{
+    color: white;
+    font-weight: 400;
+    font-size: 32px;
+    line-height: 48px;
+}
+.statics span
+{
+    color: white;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+}
+
+/* Portfolio Page */
+
+.portfolio .py-2::after
+{
+    content: '';
+    height: 4px;
+    width: 5%;
+    background-color: #0078FF;
+    position: absolute;
+    bottom: 25%;
+    left: 50%;
+    transform: translate(-50%);
+}
+.portfolio .card:hover .portfolio-pic img
+{
+    transform: scale(1.2);
+}
+.portfolio-pic img
+{
+    transition: transform .5s;
+}
+
+.portfolio h2
+{
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 58px;
+}
+.portfolio .circle{
+
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 3px solid #5EAAFF;
+    cursor: pointer;
+    
+}
+.portfolio-pic
+{
+    overflow: hidden;
+    
+}
+.portfolio .circle i
+{
+    padding-top: 95%;
+    
+}
+.portfolio .top-60
+{
+    top:-50%
+}
+
+/* Testimonial Page */
+
+.testimonial
+{
+    background-image: linear-gradient(rgba(0,122,255,.7) , rgba(0,122,255,.8)) , url('images/overlay-bg.jpg');
+    background-position: center;
+    background-attachment: fixed;
+}
+.carousel-indicators [data-bs-target]
+{
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+}
+
+/* Blog Page */
+
+.blog .pb-1::after
+{
+    content: '';
+    height: 6px;
+    width: 3%;
+    background-color: #0078FF;
+    position: absolute;
+    bottom: -50%;
+    left: 50%;
+    transform: translate(-50%);
+}
+.blog .small-pic
+{
+    width: 30px;
+    height: 30px;
+    object-fit: cover;
+}
+.blog .leat:hover
+{
+    
+    color: #298EFF;
+}
+.blog .leat
+{
+    color: black;
+}
+.blog .moving
+{
+    top: 58%;
+    left: 50%;
+}
+/* Contact Page */
+
+.contact
+{
+    background-image: linear-gradient(rgba(0,122,255,.7) , rgba(0,122,255,.8)) , url('images/overlay-bg.jpg');
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.contact h5::after
+{
+    content: '';
+    width: 20%;
+    height: 3px;
+    background-color: #0062D3;
+    position: absolute;
+    top: 20%;
+    left: 20px;
+}
+.contact .private::after{
+
+    content: '';
+    width: 20%;
+    height: 3px;
+    background-color: #0062D3;
+    position: absolute;
+    top: 25%;
+    left: 5px;
+}
+
+
+.contact .dot {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%; 
+    border: 3px solid #0062D3;
+    transition: all .5s; 
+
+  }
+.contact .dot:hover{
+    border: 3px solid #CDE1F8;
+    background-color: rgb(0, 120, 255) ;
+}
+.contact .contact-icon i{
+    padding: 6px;
+    margin-top: 10px;
+}
+.contact .cover {
+    border: 3px solid transparent;
+    transition: border 1s;
+}
+.contact .cover:hover
+{
+    border: 3px solid #CDE1F8;
+}
+
+/* Copyright Page */
+
+
+.copyright
+
+{
+    background-color: #0062D3;
+}
+.copyright-arrow
+{
+    width: 50px;
+    height: 50px;
+    transition: all .5s;
+    
+    
+}
+.copyright-arrow:hover
+{
+    background-color: #298EFF;
+    cursor: pointer;
+}
+

@@ -1,0 +1,67 @@
+/* MediaQuery Page */
+
+
+/* Small Page */
+
+@media (min-width: 640px) { 
+
+    .blog .moving
+    {
+        top: 60%;
+        left: 50%;
+    }
+
+}
+
+/* Medium Page */
+
+@media screen and (min-width: 768px) {
+    .statics .special
+{
+    height: 50vh;
+
+}
+.home-txt h1{
+    
+   font-size: 72px;
+   font-weight: 600;
+   line-height: 86px;
+}
+.blog .moving
+{
+    top: 45%;
+    left: 50%;
+}
+
+
+}
+
+/* Large Page */
+
+@media screen and (min-width: 1024px) {
+    .blog .moving
+{
+    top: 57%;
+    left: 50%;
+}
+
+}
+
+/* XLarge Page */
+
+@media screen and (min-width: 1280px){
+
+    .blog .moving
+    {
+        top: 48%;
+        left: 50%;
+    }
+    
+}
+
+/* XXLarge Page */
+ 
+@media screen and (min-width: 1536px){
+
+    
+}
